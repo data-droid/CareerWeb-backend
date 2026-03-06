@@ -1,0 +1,49 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Byte-compiled / optimized / DLL files
+*.pyo
+*.pyd
+*.so
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Logs
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+.ruff_cache/
+
+# uv
+.uv/
+.uv-cache/
+
+# OS
+.DS_Store
+Thumbs.db

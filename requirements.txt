@@ -1,0 +1,8 @@
+fastapi
+google-genai
+httpx
+beautifulsoup4
+notion-client
+python-dotenv
+uvicorn[standard]
+sqlmodel
